@@ -1,0 +1,101 @@
+Used for naming convention.
+
+- 001: Alpha, Beta and Unlimited
+- 002: Arabian Nights
+- 003: Antiquities
+- 004: Revised Edition
+- 005: Legends
+- 006: The Dark
+- 007: Fallen Empires
+- 008: Fourth Edition
+- 009: Ice Age
+- 010: Homelands
+- 011: Alliances
+- 012: Mirage
+- 013: Weatherlight
+- 014: Visions
+- 015: Fifth Edition
+- 016: Tempest
+- 017: Stronghold
+- 018: Exodus
+- 019: Urza’s Saga
+- 020: Urza’s Legacy
+- 021: Urza’s Destiny
+- 022: Classic Sixth Edition
+- 023: Mercadian Masques
+- 024: Nemesis
+- 025: Prophecy
+- 026: Invasion
+- 027: Planeshift
+- 028: Core Set Seventh Edition
+- 029: Apocalypse
+- 030: Odyssey
+- 031: Torment
+- 032: Judgment
+- 033: Onslaught
+- 034: Legions
+- 035: Scourge
+- 036: Core Set Eighth Edition
+- 037: Mirrodin
+- 038: Darksteel
+- 039: Fifth Dawn
+- 040: Champions of Kamigawa
+- 041: Betrayers of Kamigawa
+- 042: Saviors of Kamigawa
+- 043: Core Set Ninth Edition
+- 044: Ravnica: City of Guilds
+- 045: Guildpact
+- 046: Dissension
+- 047: Coldsnap
+- 048: Time Spiral
+- 049: Planar Chaos
+- 050: Future Sight
+- 051: Core Set Tenth Edition
+- 052: Lorwyn
+- 053: Morningtide
+- 054: Shadowmoor
+- 055: Eventide
+- 056: Shards of Alara
+- 057: Conflux
+- 058: Alara Reborn
+- 059: Magic 2010 Core Set
+- 060: Zendikar
+- 061: Worldwake
+- 062: Rise of the Eldrazi
+- 063: Magic 2011 Core Set
+- 064: Scars of Mirrodin
+- 065: Mirrodin Besieged
+- 066: New Phyrexia
+- 067: Magic 2012 Core Set
+- 068: Innistrad
+- 069: Dark Ascension
+- 070: Avacyn Restored
+- 071: Magic 2013 Core Set
+- 072: Return to Ravnica
+- 073: Gatecrash
+- 074: Dragon's Maze
+- 075: Magic 2014 Core Set
+- 076: Theros
+- 077: Born of the Gods
+- 078: Journey into Nyx
+- 079: Magic 2015 Core Set
+- 080: Khans of Tarkir
+- 081: Fate Reforged
+- 082: Dragons of Tarkir
+- 083: Magic Origins
+- 084: Battle For Zendikar
+- 085: Oath of the Gatewatch
+- 086: Shadows over Innistrad
+- 087: Eldritch Moon
+- 088: Kaladesh
+- 089: Aether Revolt
+- 090: Amonkhet
+- 091: Hour of Devastation
+- 092: Ixalan
+- 093: RIvals of Ixalan
+- 094: Dominaria
+- 095: Core Set 2019
+- 096: Guilds of Ravnica
+- 097: Ravnica Allegiance
+
+Source: [Magic the Gathering Card Set Archive](https://magic.wizards.com/en/products/card-set-archive)
