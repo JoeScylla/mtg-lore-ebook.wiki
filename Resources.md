@@ -1,0 +1,3 @@
+- [Wizards if the Coast: Magic the Gathering: Story](https://magic.wizards.com/en/story)
+- [Wizards if the Coast: "Magic Story" series](https://mtg.gamepedia.com/Magic_Story)
+- [Wizards if the Coast:  "Savor the Flavor" series](https://mtg.gamepedia.com/Savor_the_Flavor)
